@@ -1,0 +1,8 @@
+{
+  "display": "standalone",
+  "lang": "en",
+  "name": "Drag Drop UI Builder",
+  "short_name": "Drag Drop UI Builder",
+  "start_url": "/?utm_source=web_app_manifest",
+  "orientation": "portrait"
+}

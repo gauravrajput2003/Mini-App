@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.js": "/static/js/main.60c271d4.js",
+    "static/js/180.bf303ff9.js": "/static/js/180.bf303ff9.js",
+    "index.html": "/index.html",
+    "serve.json": "/serve.json",
+    "manifest.json": "/manifest.json",
+    "main.60c271d4.js.map": "/static/js/main.60c271d4.js.map",
+    "180.bf303ff9.js.map": "/static/js/180.bf303ff9.js.map"
+  },
+  "entrypoints": [
+    "static/js/180.bf303ff9.js",
+    "static/js/main.60c271d4.js"
+  ]
+}

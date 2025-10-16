@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Drag Drop UI Builder",
+    "slug": "drag-drop-ui-builder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "web": {
+      "bundler": "webpack"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "platforms": ["ios", "android", "web"]
+  }
+}
